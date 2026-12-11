@@ -59,7 +59,7 @@ Simulates the full lifecycle of a modern game/package download rather than a sim
 ## 📸 Screenshots
 
 ### 1. Active Download & Live Telemetry (`Crimson Obsidian`)
-<img width="1166" height="778" alt="Active Download Telemetry" src="https://github.com/user-attachments/assets/d78d6c8f-5fc4-4207-81ae-472f543a3955" />
+<img width="1166" height="778" alt="Active Download Telemetry" src="https://github.com/user-attachments/assets/b621d384-0178-42e1-a5f6-6bd3311ac8d5" />
 
 ### 2. Chameleon Cover-Sync Engine (Adaptive Cover Palette)
 <img width="1157" height="772" alt="Chameleon Cover Sync" src="https://github.com/user-attachments/assets/b4e03548-364b-4504-8172-0e24ab4bbc63" />
@@ -94,3 +94,4 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:"Dow
 ## 👨‍💻 Author
 
 Developed & designed by **Marwan**.
+
