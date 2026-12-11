@@ -1,3 +1,4 @@
+<img width="1144" height="71" alt="Screenshot_1" src="https://github.com/user-attachments/assets/21016115-3fe2-43fe-956d-f91995f3df65" />
 # ⚡ Download Manager V8.0 — Network & Storage Telemetry Simulator
 
 A modern, custom-drawn **C# WinForms** desktop application that simulates a high-speed multi-threaded download manager and real-time hardware/network telemetry monitor. Built from the ground up with **100% native GDI+ custom controls**, Windows DWM rounded corners, and `ITaskbarList3` taskbar integration—requiring **zero external UI libraries**.
