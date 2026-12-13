@@ -15,7 +15,7 @@ A modern, custom-drawn **C# WinForms** desktop application that simulates a high
 <img width="1157" height="771" alt="Screenshot_1" src="https://github.com/user-attachments/assets/294e276a-9f49-4c8b-96d3-f488498f3abc" />
 
 #### 🏆 Achievements Preview
-<img width="1163" height="773" alt="Screenshot_2" src="https://github.com/user-attachments/assets/400f73ca-4dba-48e1-96dc-99915a4ca3cf" />
+<img width="1155" height="770" alt="Screenshot_2" src="https://github.com/user-attachments/assets/2607c115-20b6-4466-ac84-ceecc6b322bc" />
 
 ---
 ## ✨ What's New in V8.0
