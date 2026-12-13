@@ -8,7 +8,10 @@
 A modern, custom-drawn **C# WinForms** desktop application that simulates a high-speed multi-threaded download manager and real-time hardware/network telemetry monitor. Built from the ground up with **100% native GDI+ custom controls**, Windows DWM rounded corners, and `ITaskbarList3` taskbar integration—requiring **zero external UI libraries**.
 
 ---
-
+> [!IMPORTANT]
+> 🚀 **Version 9.0 (+34-Item Embedded Library (Ready AAA Games/Classics/Engines/OS/Tools) /  + Achievements System) is READY!**
+> I will drop the **V9.0** release right here as soon as this repository hits **35 Stars ⭐**
+---
 ## ✨ What's New in V8.0
 
 - **🎨 8 Handcrafted Themes + Chameleon Cover-Sync:** Expanded from 4 to 8 themes, featuring the new **Chameleon Adaptive Engine** that automatically extracts the dominant color from your active cover art and synchronizes the entire UI palette in real time.
