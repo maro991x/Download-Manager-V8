@@ -8,7 +8,7 @@
 A modern, custom-drawn **C# WinForms** desktop application that simulates a high-speed multi-threaded download manager and real-time hardware/network telemetry monitor. Built from the ground up with **100% native GDI+ custom controls**, Windows DWM rounded corners, and `ITaskbarList3` taskbar integration—requiring **zero external UI libraries**.
 
 ---
-> [!IMPORTANT]
+> [!IMPORTANT] [⬇️MAJOR UPDATE⬇️]
 > 🚀 **Version 9.1 (+75-Item Embedded Library🎮 (AAA Games/Classics/Engines/OS/Tools) + 🏆 Achievements System) is READY TO RELEASE!**
 > I will drop the **V9.1** release right here as soon as this repository hits **15 Stars ⭐**
 > #### 📸 Library Preview
