@@ -13,7 +13,7 @@ A modern, custom-drawn **C# WinForms** desktop application that simulates a high
 >  [**MAJOR UPDATE ⬇️**]
 > 
 > 🚀 **Version 9.1 (+75-Item Embedded Library🎮 (AAA Games/Classics/Engines/OS/Tools) + 🏆 Achievements System) is READY TO RELEASE!**
-> I will drop the **V9.1** release right here as soon as this repository hits **15 Stars ⭐**
+> I will drop the **V9.1** release right here as soon as this repository hits **10 Stars ⭐**
 > #### 📸 Library Preview
 <img width="1666" height="1013" alt="Screenshot_1" src="https://github.com/user-attachments/assets/61ad8f52-2180-4495-a5b4-e07f7607eb39" />
 
