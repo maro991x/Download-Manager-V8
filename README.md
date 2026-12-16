@@ -12,13 +12,13 @@ A modern, custom-drawn **C# WinForms** desktop application that simulates a high
 > 
 >  [**MAJOR UPDATE ⬇️**]
 > 
-> 🚀 **Version 9.1 (+75-Item Embedded Library🎮 (AAA Games/Classics/Engines/OS/Tools) + 🏆 Achievements System) is READY TO RELEASE!**
-> I will drop the **V9.1** release right here as soon as this repository hits **10 Stars ⭐**
+> 🚀 **Version 9.2 (+75-Item Embedded Library🎮 (AAA Games/Classics/Engines/OS/Tools) + 🏆 Achievements System) is READY TO RELEASE!**
+> I will drop the **V9.2** release right here as soon as this repository hits **10 Stars ⭐**
 > #### 📸 Library Preview
-<img width="1666" height="1013" alt="Screenshot_1" src="https://github.com/user-attachments/assets/61ad8f52-2180-4495-a5b4-e07f7607eb39" />
+<img width="1672" height="1011" alt="Screenshot_1" src="https://github.com/user-attachments/assets/3bb035e1-d6bb-4a17-9640-afe22f6060d0" />
 
 ### 2 . More Games
-<img width="1673" height="1015" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c82b5071-badf-42d2-82f6-9a10bcd188ab" />
+<img width="1673" height="1014" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c21282f0-2bae-4f02-84d9-7eee1f13313b" />
 
 #### 🏆 Achievements Preview
 <img width="1472" height="646" alt="Screenshot_5" src="https://github.com/user-attachments/assets/08f56ec0-8a4f-4002-9dc2-6045b7ae9d86" />
