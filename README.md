@@ -11,7 +11,7 @@ A modern, custom-drawn **C# WinForms** desktop application that simulates a high
 > [!IMPORTANT]
 > **[MAJOR UPDATE 🔃]**
 >
-> 🎉 **Version 9.2 [FULL EDITION (~70 MB)] (+103-Item Embedded Library 🎮 — AAA Games / Classics / Engines / OS / Tools + 🏆 Achievements System) is READY FOR LAUNCH! V9.2 will officially drop on December 23, 2026 🎉**
+> 🎉 **Version 9.2 [FULL EDITION (~70 MB)] (+103-Item Embedded Library 🎮 — AAA Games / Classics / Engines / OS / Tools + 🏆 Achievements System) is READY FOR LAUNCH! V9.2 will officially drop on December 24, 2026 🎉**
 > 
 > #### 📸 Library Preview
 <img width="1672" height="1011" alt="Screenshot_1" src="https://github.com/user-attachments/assets/3bb035e1-d6bb-4a17-9640-afe22f6060d0" />
