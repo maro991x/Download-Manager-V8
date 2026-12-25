@@ -1,6 +1,6 @@
-# ⚡ Download Manager V8.0 — Network & Storage Telemetry Simulator
+# ⚡ Download Manager V9.2 — Network & Storage Telemetry Simulator
 
-![Version](https://img.shields.io/badge/Version-8.0-007AF5?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-9.2-007AF5?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20(WinForms%20%2F%20GDI%2B)-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(Single%20File)-22C55E?style=for-the-badge)
@@ -8,24 +8,46 @@
 A modern, custom-drawn **C# WinForms** desktop application that simulates a high-speed multi-threaded download manager and real-time hardware/network telemetry monitor. Built from the ground up with **100% native GDI+ custom controls**, Windows DWM rounded corners, and `ITaskbarList3` taskbar integration—requiring **zero external UI libraries**.
 
 ---
+
 > [!IMPORTANT]
-> **[MAJOR UPDATE 🔃]**
+> **[MAJOR UPDATE — NOW LIVE 🚀]**
 >
-> 🎉 **Version 9.2 [FULL EDITION (~70 MB)] (+103-Item Embedded Library 🎮 — AAA Games / Classics / Engines / OS / Tools + 🏆 Achievements System) is READY FOR LAUNCH! V9.2 will officially drop on December 25, 2026 🎉**
-> 
-> #### 📸 Library Preview
+> 🎉 **Version 9.2 [FULL EDITION (~70 MB)] is officially OUT NOW (December 25, 2026)!** Featuring a **103-item embedded library 🎮** (AAA Games / Classics / Engines / OS / Tools), a **12-trophy Achievements System 🏆**, a new **Maximize / Restore window control 🖥️**, custom standalone packaging, and startup theme fixes. Grab the executable from **Releases**!
+
+### 📸 Library Preview
 <img width="1672" height="1011" alt="Screenshot_1" src="https://github.com/user-attachments/assets/3bb035e1-d6bb-4a17-9640-afe22f6060d0" />
 
-### 2 . More Games
+### 🎮 More Games
 <img width="1673" height="1014" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c21282f0-2bae-4f02-84d9-7eee1f13313b" />
 
-#### 🏆 Achievements Preview
+### 🏆 Achievements Preview
 <img width="1474" height="625" alt="Screenshot_3" src="https://github.com/user-attachments/assets/57ca1697-8446-4976-8aca-95879d0466b4" />
 
 ---
-## ✨ What's New in V8.0
 
-- **🎨 8 Handcrafted Themes + Chameleon Cover-Sync:** Expanded from 4 to 8 themes, featuring the new **Chameleon Adaptive Engine** that automatically extracts the dominant color from your active cover art and synchronizes the entire UI palette in real time.
+## ✨ What's New in V9.2
+
+- **📚 103-Item Embedded Game & Software Library:** Built-in catalog spanning **AAA Games**, **Classics**, **Game Engines**, **Operating Systems**, and **Tools**—complete with embedded cover art and unique custom RGB accent profiles, requiring zero external folders or internet access.
+- **🏆 Career Achievements System (12/12 Trophies):** Track and unlock 12 career milestones covering download speeds, queue management, theme exploration, library collection, and simulation challenges.
+- **🖥️ Maximize / Restore Button:** Added full-screen maximize/restore support to the custom title bar.
+- **💎 Standalone Full Edition Packaging:** Compiled into a single self-contained `~70 MB` executable with embedded cover resources, a custom Win32 icon, and official Windows assembly metadata.
+- **🛠️ Bug Fixes & UI Polish:**
+  - Fixed startup theme initialization order so the active default theme (such as **Vice Sunset**) renders immediately across the entire window on launch without glitches or crashes.
+  - Resolved layout scaling and alignment quirks across tabs alongside improved GDI+ double-buffering stability.
+
+### ⚖️ Lite vs. Full Edition (V9.2)
+
+| Feature | Lite Edition (`~500 KB`) | Full Edition V9.2 (`~66 MB`) |
+| :--- | :---: | :---: |
+| **Custom Manual Downloads** | ✅ | ✅ |
+| **103-Item Library & Embedded Covers** | ❌ | ✅ |
+| **8 Themes + Chameleon Cover-Sync** | ❌ | ✅ |
+| **12 Unlockable Achievements** | ❌ | ✅ |
+| **Full Queue & Telemetry Analytics** | Limited | ✅ |
+
+### 🔹 Previous Highlights (from V8.0)
+
+- **🎨 8 Handcrafted Themes + Chameleon Cover-Sync:** Expanded from 4 to 8 themes, featuring the **Chameleon Adaptive Engine** that automatically extracts the dominant color from your active cover art and synchronizes the entire UI palette in real time.
 - **🌌 Ambient Cover Glow:** Dynamic radial lighting across the Hero Download Card that adapts to the artwork of the active package.
 - **📦 84-Asset Multi-Engine Stream Catalog:** Realistic non-repeating shuffle-bag file stream simulation covering **Rockstar RAGE** (`.rpf`), **Unreal Engine 5** (`.pak`, `.ucas`, `.utoc`), **Frostbite**, **RE Engine**, **REDengine**, **DirectStorage**, **DLSS/FSR**, and compressed repacks (`LZMA2` / `ZSTD`).
 - **🎯 Refined Calm Sidebar Navigation:** Redesigned sidebar tabs with subtle contrast, smooth rounded highlights, and crisp typography.
@@ -91,13 +113,13 @@ Simulates the full lifecycle of a modern game/package download rather than a sim
 
 ## 🛠️ How to Build & Run
 
-Because the entire application is self-contained in a single C# source file (`DownloadSimulatorV8.cs`) using built-in .NET assemblies, you can compile it directly with the native Windows C# compiler (`csc.exe`) without needing heavy IDEs:
+Because the entire application is self-contained in a single C# source file (`DownloadSimulatorV9.2.cs`) using built-in .NET assemblies, you can compile it directly with the native Windows C# compiler (`csc.exe`) without needing heavy IDEs:
 
 ```cmd
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:"DownloadSimulatorV8.exe" "DownloadSimulatorV8.cs"
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /optimize+ /out:"DownloadSimulatorV9.2.exe" "DownloadSimulatorV9.2.cs" "AssemblyInfo.cs"
 ```
 
-*(Optional: Add `/win32icon:"path\to\icon.ico"` to embed a custom executable icon.)*
+*(To build the Full Edition with embedded covers and icon, include `/win32icon:"path\to\icon.ico"` and embed each asset in the `Covers\` folder using `/resource:"Covers\file.jpg","file.jpg"`.)*
 
 ### Requirements
 - **OS:** Windows 10 / Windows 11 (x64)
@@ -108,4 +130,3 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:"Dow
 ## 👨‍💻 Author
 
 Developed & designed by **Marwan**.
-
